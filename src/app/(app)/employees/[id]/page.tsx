@@ -37,12 +37,12 @@ export default function EmployeeDetailPage({ params }: { params: Promise<{ id: s
         title={`${employee.name} さんのカルテ`}
         subtitle={`${employee.nameKana} ／ ${employee.branch}`}
       />
-      <div className="p-6 space-y-4">
+      <div className="p-4 md:p-6 space-y-4">
 
         {/* Back + status */}
         <div className="flex items-center justify-between">
           <Link href="/employees" className="text-blue-600 hover:text-blue-800 text-sm font-medium">
-            ← 従業員一覧に戻る
+            ← 一覧に戻る
           </Link>
           <StatusBadge status={employee.status} />
         </div>
@@ -54,7 +54,7 @@ export default function EmployeeDetailPage({ params }: { params: Promise<{ id: s
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-4 py-3 text-sm font-medium whitespace-nowrap border-b-2 transition-colors ${
+                className={`px-3 py-3 text-xs md:text-sm md:px-4 font-medium whitespace-nowrap border-b-2 transition-colors ${
                   activeTab === tab
                     ? 'border-blue-600 text-blue-600'
                     : 'border-transparent text-gray-500 hover:text-gray-700'
@@ -65,7 +65,7 @@ export default function EmployeeDetailPage({ params }: { params: Promise<{ id: s
             ))}
           </div>
 
-          <div className="p-6">
+          <div className="p-4 md:p-6">
             {/* 基本情報 */}
             {activeTab === '基本情報' && (
               <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">

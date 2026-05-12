@@ -2,8 +2,8 @@ import { BranchStatus } from '@/types';
 
 export default function BranchStatusTable({ data }: { data: BranchStatus[] }) {
   return (
-    <div className="overflow-hidden rounded-xl border border-gray-200 bg-white">
-      <table className="w-full text-sm">
+    <div className="rounded-xl border border-gray-200 bg-white overflow-x-auto">
+      <table className="w-full text-sm min-w-[480px]">
         <thead>
           <tr className="bg-gray-50 border-b border-gray-200">
             <th className="text-left px-4 py-3 font-semibold text-gray-700">拠点</th>

@@ -32,7 +32,7 @@ export default function DashboardPage() {
   return (
     <div>
       <Header title="ダッシュボード" subtitle="コンプライアンスリスクの一覧" />
-      <div className="p-6 space-y-6">
+      <div className="p-4 md:p-6 space-y-4 md:space-y-6">
 
         {/* Alert cards */}
         <section>

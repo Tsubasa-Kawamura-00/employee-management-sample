@@ -78,8 +78,8 @@ export default function ApplicationsPage() {
     return (
       <div>
         <Header title="申請フォーム" />
-        <div className="p-6">
-          <div className="max-w-lg mx-auto bg-white rounded-xl border border-green-200 p-8 text-center">
+        <div className="p-4 md:p-6">
+          <div className="max-w-lg mx-auto bg-white rounded-xl border border-green-200 p-6 md:p-8 text-center">
             <div className="text-5xl mb-4">✅</div>
             <h2 className="text-xl font-bold text-green-800 mb-2">申請を受け付けました</h2>
             <p className="text-gray-600 text-sm mb-6">
@@ -100,7 +100,7 @@ export default function ApplicationsPage() {
   return (
     <div>
       <Header title="申請フォーム" subtitle="免許更新・保険更新・経路変更の申請" />
-      <div className="p-6">
+      <div className="p-4 md:p-6">
         <div className="max-w-2xl">
 
           {/* Form type selector */}

@@ -41,7 +41,7 @@ export default function AuditPage() {
   return (
     <div>
       <Header title="監査用一括出力" subtitle="運転者台帳・教育記録をPDFで出力します" />
-      <div className="p-6 space-y-4">
+      <div className="p-4 md:p-6 space-y-4">
 
         {/* Export button */}
         <div className="flex items-center justify-between bg-blue-50 border border-blue-200 rounded-xl px-5 py-4">
@@ -63,8 +63,8 @@ export default function AuditPage() {
         </div>
 
         {/* Employee selection table */}
-        <div className="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <table className="w-full text-sm">
+        <div className="bg-white rounded-xl border border-gray-200 overflow-x-auto">
+          <table className="w-full text-sm min-w-[500px]">
             <thead>
               <tr className="bg-gray-50 border-b border-gray-200">
                 <th className="px-4 py-3 w-10">
